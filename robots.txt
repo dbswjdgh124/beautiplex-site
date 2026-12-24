@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /search?
+Disallow: /embed/
 
 Sitemap: https://www.beautiplex.co.kr/sitemap.xml

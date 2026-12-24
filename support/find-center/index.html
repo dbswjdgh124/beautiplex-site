@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>수도권 센터찾기 | 고객지원 | 뷰티플렉스</title>
+  <meta name="description" content="서울·경기·인천 67개 지역 키워드와 지하철역 기준으로 뷰티플렉스 센터를 조회합니다.">
+  <link rel="canonical" href="https://www.beautiplex.co.kr/support/find-center/">
+  <link rel="icon" href="/assets/img/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/brand/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">
+  <link rel="preload" href="/assets/fonts/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Pretendard-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"수도권 센터찾기 | 고객지원 | 뷰티플렉스","description":"서울·경기·인천 67개 지역 키워드와 지하철역 기준으로 뷰티플렉스 센터를 조회합니다.","url":"https://www.beautiplex.co.kr/support/find-center/","isPartOf":{"@type":"WebSite","name":"뷰티플렉스","url":"https://www.beautiplex.co.kr/"}},{"@type":"ItemList","name":"수도권 공식 센터","numberOfItems":67,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://www.beautiplex.co.kr/support/center/gangnam/","name":"뷰티플렉스 강남센터"},{"@type":"ListItem","position":2,"url":"https://www.beautiplex.co.kr/support/center/gangdong/","name":"뷰티플렉스 강동구센터"},{"@type":"ListItem","position":3,"url":"https://www.beautiplex.co.kr/support/center/gangbuk/","name":"뷰티플렉스 강북센터"},{"@type":"ListItem","position":4,"url":"https://www.beautiplex.co.kr/support/center/gangseo/","name":"뷰티플렉스 강서구센터"},{"@type":"ListItem","position":5,"url":"https://www.beautiplex.co.kr/support/center/gwanak/","name":"뷰티플렉스 관악구센터"},{"@type":"ListItem","position":6,"url":"https://www.beautiplex.co.kr/support/center/gwangjin/","name":"뷰티플렉스 광진구센터"},{"@type":"ListItem","position":7,"url":"https://www.beautiplex.co.kr/support/center/guro/","name":"뷰티플렉스 구로센터"},{"@type":"ListItem","position":8,"url":"https://www.beautiplex.co.kr/support/center/geumcheon/","name":"뷰티플렉스 금천구센터"},{"@type":"ListItem","position":9,"url":"https://www.beautiplex.co.kr/support/center/nowon/","name":"뷰티플렉스 노원센터"},{"@type":"ListItem","position":10,"url":"https://www.beautiplex.co.kr/support/center/dobong/","name":"뷰티플렉스 도봉구센터"},{"@type":"ListItem","position":11,"url":"https://www.beautiplex.co.kr/support/center/dongdaemun/","name":"뷰티플렉스 동대문센터"},{"@type":"ListItem","position":12,"url":"https://www.beautiplex.co.kr/support/center/dongjak/","name":"뷰티플렉스 동작구센터"},{"@type":"ListItem","position":13,"url":"https://www.beautiplex.co.kr/support/center/mapo/","name":"뷰티플렉스 마포센터"},{"@type":"ListItem","position":14,"url":"https://www.beautiplex.co.kr/support/center/seodaemun/","name":"뷰티플렉스 서대문센터"},{"@type":"ListItem","position":15,"url":"https://www.beautiplex.co.kr/support/center/seocho/","name":"뷰티플렉스 서초센터"},{"@type":"ListItem","position":16,"url":"https://www.beautiplex.co.kr/support/center/seongdong/","name":"뷰티플렉스 성동구센터"},{"@type":"ListItem","position":17,"url":"https://www.beautiplex.co.kr/support/center/seongbuk/","name":"뷰티플렉스 성북센터"},{"@type":"ListItem","position":18,"url":"https://www.beautiplex.co.kr/support/center/songpa/","name":"뷰티플렉스 송파센터"},{"@type":"ListItem","position":19,"url":"https://www.beautiplex.co.kr/support/center/yangcheon/","name":"뷰티플렉스 양천구센터"},{"@type":"ListItem","position":20,"url":"https://www.beautiplex.co.kr/support/center/yeongdeungpo/","name":"뷰티플렉스 영등포센터"},{"@type":"ListItem","position":21,"url":"https://www.beautiplex.co.kr/support/center/yongsan/","name":"뷰티플렉스 용산센터"},{"@type":"ListItem","position":22,"url":"https://www.beautiplex.co.kr/support/center/eunpyeong/","name":"뷰티플렉스 은평구센터"},{"@type":"ListItem","position":23,"url":"https://www.beautiplex.co.kr/support/center/jongno/","name":"뷰티플렉스 종로센터"},{"@type":"ListItem","position":24,"url":"https://www.beautiplex.co.kr/support/center/junggu/","name":"뷰티플렉스 중구센터"},{"@type":"ListItem","position":25,"url":"https://www.beautiplex.co.kr/support/center/jungnang/","name":"뷰티플렉스 중랑센터"},{"@type":"ListItem","position":26,"url":"https://www.beautiplex.co.kr/support/center/gapyeong/","name":"뷰티플렉스 가평센터"},{"@type":"ListItem","position":27,"url":"https://www.beautiplex.co.kr/support/center/goyang/","name":"뷰티플렉스 고양시센터"},{"@type":"ListItem","position":28,"url":"https://www.beautiplex.co.kr/support/center/gwacheon/","name":"뷰티플렉스 과천센터"},{"@type":"ListItem","position":29,"url":"https://www.beautiplex.co.kr/support/center/gwangmyeong/","name":"뷰티플렉스 광명센터"},{"@type":"ListItem","position":30,"url":"https://www.beautiplex.co.kr/support/center/gyeonggi-gwangju/","name":"뷰티플렉스 경기광주센터"},{"@type":"ListItem","position":31,"url":"https://www.beautiplex.co.kr/support/center/guri/","name":"뷰티플렉스 구리센터"},{"@type":"ListItem","position":32,"url":"https://www.beautiplex.co.kr/support/center/gunpo/","name":"뷰티플렉스 군포센터"},{"@type":"ListItem","position":33,"url":"https://www.beautiplex.co.kr/support/center/gimpo/","name":"뷰티플렉스 김포센터"},{"@type":"ListItem","position":34,"url":"https://www.beautiplex.co.kr/support/center/namyangju/","name":"뷰티플렉스 남양주센터"},{"@type":"ListItem","position":35,"url":"https://www.beautiplex.co.kr/support/center/dongducheon/","name":"뷰티플렉스 동두천센터"},{"@type":"ListItem","position":36,"url":"https://www.beautiplex.co.kr/support/center/bucheon/","name":"뷰티플렉스 부천센터"},{"@type":"ListItem","position":37,"url":"https://www.beautiplex.co.kr/support/center/seongnam/","name":"뷰티플렉스 성남센터"},{"@type":"ListItem","position":38,"url":"https://www.beautiplex.co.kr/support/center/suwon/","name":"뷰티플렉스 수원센터"},{"@type":"ListItem","position":39,"url":"https://www.beautiplex.co.kr/support/center/siheung/","name":"뷰티플렉스 시흥센터"},{"@type":"ListItem","position":40,"url":"https://www.beautiplex.co.kr/support/center/ansan/","name":"뷰티플렉스 안산센터"},{"@type":"ListItem","position":41,"url":"https://www.beautiplex.co.kr/support/center/anseong/","name":"뷰티플렉스 안성센터"},{"@type":"ListItem","position":42,"url":"https://www.beautiplex.co.kr/support/center/anyang/","name":"뷰티플렉스 안양센터"},{"@type":"ListItem","position":43,"url":"https://www.beautiplex.co.kr/support/center/yangju/","name":"뷰티플렉스 양주센터"},{"@type":"ListItem","position":44,"url":"https://www.beautiplex.co.kr/support/center/yangpyeong/","name":"뷰티플렉스 양평센터"},{"@type":"ListItem","position":45,"url":"https://www.beautiplex.co.kr/support/center/yeoju/","name":"뷰티플렉스 여주센터"},{"@type":"ListItem","position":46,"url":"https://www.beautiplex.co.kr/support/center/yeoncheon/","name":"뷰티플렉스 연천센터"},{"@type":"ListItem","position":47,"url":"https://www.beautiplex.co.kr/support/center/osan/","name":"뷰티플렉스 오산센터"},{"@type":"ListItem","position":48,"url":"https://www.beautiplex.co.kr/support/center/yongin/","name":"뷰티플렉스 용인센터"},{"@type":"ListItem","position":49,"url":"https://www.beautiplex.co.kr/support/center/uiwang/","name":"뷰티플렉스 의왕센터"},{"@type":"ListItem","position":50,"url":"https://www.beautiplex.co.kr/support/center/uijeongbu/","name":"뷰티플렉스 의정부센터"},{"@type":"ListItem","position":51,"url":"https://www.beautiplex.co.kr/support/center/icheon/","name":"뷰티플렉스 이천센터"},{"@type":"ListItem","position":52,"url":"https://www.beautiplex.co.kr/support/center/paju/","name":"뷰티플렉스 파주센터"},{"@type":"ListItem","position":53,"url":"https://www.beautiplex.co.kr/support/center/pyeongtaek/","name":"뷰티플렉스 평택센터"},{"@type":"ListItem","position":54,"url":"https://www.beautiplex.co.kr/support/center/pocheon/","name":"뷰티플렉스 포천센터"},{"@type":"ListItem","position":55,"url":"https://www.beautiplex.co.kr/support/center/hanam/","name":"뷰티플렉스 하남센터"},{"@type":"ListItem","position":56,"url":"https://www.beautiplex.co.kr/support/center/hwaseong/","name":"뷰티플렉스 화성센터"},{"@type":"ListItem","position":57,"url":"https://www.beautiplex.co.kr/support/center/jemulpo/","name":"뷰티플렉스 제물포센터"},{"@type":"ListItem","position":58,"url":"https://www.beautiplex.co.kr/support/center/yeongjong/","name":"뷰티플렉스 영종구센터"},{"@type":"ListItem","position":59,"url":"https://www.beautiplex.co.kr/support/center/michuhol/","name":"뷰티플렉스 미추홀구센터"},{"@type":"ListItem","position":60,"url":"https://www.beautiplex.co.kr/support/center/yeonsu/","name":"뷰티플렉스 연수구센터"},{"@type":"ListItem","position":61,"url":"https://www.beautiplex.co.kr/support/center/namdong/","name":"뷰티플렉스 남동구센터"},{"@type":"ListItem","position":62,"url":"https://www.beautiplex.co.kr/support/center/bupyeong/","name":"뷰티플렉스 부평센터"},{"@type":"ListItem","position":63,"url":"https://www.beautiplex.co.kr/support/center/gyeyang/","name":"뷰티플렉스 계양구센터"},{"@type":"ListItem","position":64,"url":"https://www.beautiplex.co.kr/support/center/seohae/","name":"뷰티플렉스 서해구센터"},{"@type":"ListItem","position":65,"url":"https://www.beautiplex.co.kr/support/center/geomdan/","name":"뷰티플렉스 검단센터"},{"@type":"ListItem","position":66,"url":"https://www.beautiplex.co.kr/support/center/ganghwa/","name":"뷰티플렉스 강화군센터"},{"@type":"ListItem","position":67,"url":"https://www.beautiplex.co.kr/support/center/ongjin/","name":"뷰티플렉스 옹진군센터"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.beautiplex.co.kr/"},{"@type":"ListItem","position":2,"name":"고객지원","item":"https://www.beautiplex.co.kr/support/"},{"@type":"ListItem","position":3,"name":"센터찾기","item":"https://www.beautiplex.co.kr/support/find-center/"}]}]}</script>
+</head>
+<body class="find-page">
+  <div id="chrome-top"></div>
+  <main id="main">
+    <div class="find-top">
+      <div class="find-top-inner">
+        <p class="breadcrumb"><a href="/">홈</a> <span>&gt;</span> <a href="/support/">고객지원</a> <span>&gt;</span> 센터찾기</p>
+        <h1 class="find-page-title">센터찾기</h1>
+        <div class="region-shortcuts" aria-label="광역 센터 바로가기">
+          <a href="/support/center/seoul/">서울 전체(25)</a>
+          <a href="/support/center/gyeonggi/">경기 전체(31)</a>
+          <a href="/support/center/incheon/">인천 전체(11)</a>
+        </div>
+        <div class="notice-band">
+          <strong>접수 및 운영 안내</strong>
+          <hr>
+          <ul>
+            <li>서울·경기·인천 <b>67개 공식 센터</b>의 주소와 담당 지역을 기준으로 조회합니다.</li>
+            <li>각 센터는 <b>운영 중</b>이며 <b>예약 접수</b>를 진행합니다.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="find-app" id="find-app">
+      <aside class="find-panel" id="find-panel">
+        <div class="find-tabs" role="tablist" aria-label="센터 조회 방식">
+          <button role="tab" type="button" class="is-active" data-tab="region">지역</button>
+          <button role="tab" type="button" data-tab="search">검색</button>
+          <button role="tab" type="button" data-tab="station">지하철역</button>
+        </div>
+        <div class="find-filters" id="panel-region">
+          <label class="sr-only" for="f-metro">광역시/도</label>
+          <select id="f-metro" aria-label="광역시/도"></select>
+          <div class="filter-search-row">
+            <label class="sr-only" for="f-sigungu">시/군/구</label>
+            <select id="f-sigungu" aria-label="시/군/구"></select>
+            <button class="btn-search" type="button" id="btn-region-search">검색</button>
+          </div>
+        </div>
+        <div class="find-filters" id="panel-search" hidden>
+          <label class="sr-only" for="f-q">센터명·지역·주소</label>
+          <div class="filter-search-row">
+            <input id="f-q" type="search" placeholder="센터명, 지역, 주소" aria-label="센터명·지역·주소">
+            <button class="btn-search" type="button" id="btn-text-search">검색</button>
+          </div>
+        </div>
+        <div class="find-filters" id="panel-station" hidden>
+          <label class="sr-only" for="f-line">호선</label>
+          <select id="f-line" aria-label="호선"></select>
+          <div class="filter-search-row">
+            <label class="sr-only" for="f-station">역명</label>
+            <select id="f-station" aria-label="역명"></select>
+            <button class="btn-search" type="button" id="btn-station-search">검색</button>
+          </div>
+        </div>
+        <div class="find-secondary">
+          <button type="button" id="btn-near-sort">내 위치 기준</button>
+          <button type="button" id="btn-near">내 위치 검색</button>
+          <button type="button" id="btn-addr">내 주소로 검색</button>
+        </div>
+        <button class="map-toggle-link" type="button" id="btn-map-toggle" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
+          <span>지도보기</span>
+        </button>
+        <div class="find-list-head">
+          <strong>수도권 공식 센터 목록</strong>
+          <span>검색 결과 <b id="result-count">0건</b></span>
+        </div>
+        <p class="alias-note find-alias" id="alias-note" hidden></p>
+        <p class="alias-note find-alias" id="near-note" hidden></p>
+        <div class="center-list" id="center-list"></div>
+        <button class="panel-collapse" type="button" id="btn-collapse" aria-label="목록 접기">&lt;</button>
+      </aside>
+      <div class="map-pane">
+        <div id="map" role="application" aria-label="센터 지도"></div>
+      </div>
+    </div>
+  </main>
+  <div id="chrome-bottom"></div>
+  <div class="center-modal" id="center-modal" role="dialog" aria-modal="true" aria-label="센터 정보"></div>
+  <script src="/assets/js/data.js" defer></script>
+  <script src="/assets/js/centers.js" defer></script>
+  <script src="/assets/js/chrome.js" defer></script>
+  <script src="/assets/vendor/leaflet/leaflet.js" defer></script>
+  <script src="/assets/js/center.js" defer></script>
+  <script src="/assets/js/notice-board.js" defer></script>
+  <script src="/assets/js/center-detail.js" defer></script>
+  <script src="/assets/js/geo-near.js" defer></script>
+  <script src="/assets/js/find-center.js" defer></script>
+  <div class="mobile-call-dock"><iframe data-src="/embed/mobile-call-bar.html" title="대표상담하기" width="100%" height="64"></iframe></div>
+  <script>(function(){function loadCallBar(){var frame=document.querySelector(".mobile-call-dock iframe[data-src]");if(!frame)return;frame.src=frame.getAttribute("data-src");frame.removeAttribute("data-src");}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",loadCallBar);else loadCallBar();})();</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# 뷰티플렉스
+
+뷰티플렉스는 서울·경기·인천 수도권을 대상으로 출장안마·출장마사지·홈케어 정보를 제공하는 독자 플랫폼입니다. LG전자·LG생활건강과 제휴 또는 공식 관계가 없습니다.
+
+현재 공개된 화면:
+- https://www.beautiplex.co.kr/
+- https://www.beautiplex.co.kr/support/find-center/
+- https://www.beautiplex.co.kr/support/center/seoul/
+- https://www.beautiplex.co.kr/support/center/gyeonggi/
+- https://www.beautiplex.co.kr/support/center/incheon/
+- https://www.beautiplex.co.kr/support/center/gangnam/
+- https://www.beautiplex.co.kr/programs/
+- https://www.beautiplex.co.kr/beauty/
+- https://www.beautiplex.co.kr/magazine/
+- https://www.beautiplex.co.kr/sitemap/
+
+이 문서는 검색 순위나 인공지능 노출을 보장하지 않습니다.
